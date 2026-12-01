@@ -2,7 +2,7 @@
 #SingleInstance Force
 ; ================================================================================
 ; AutoHotkey Copy-Paste TanTadiTaz Script v.2.0
-; by Aleksandrs M. Orrin (aka r.n. Aleksander Mamajevs)
+; by Alex Orren
 ; ================================================================================
 ;
 ; DESCRIPTION:
@@ -105,14 +105,14 @@
 ; SYSTEM REQUIREMENTS:
 ; ================================================================================
 ; • Windows 7/8/10/11
-; • AutoHotkey v1.1+ or v2.0+
+; • AutoHotkey v1.1
 ; • Script execution permissions
 ;
 ; ================================================================================
 ; LICENSE:
 ; ================================================================================
-; Free to use and modify
-; Preserve authorship when distributing
+; MIT License (see the LICENSE file)
+; Free to use and modify, keep the copyright notice
 ;
 ; ================================================================================
 ; CONTACT:

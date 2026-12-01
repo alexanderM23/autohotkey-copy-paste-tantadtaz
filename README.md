@@ -1,12 +1,24 @@
 # TanTadiTaz: Tab-based AHK Workflow v.2.0
 
-> An AutoHotkey script that turns your `Tab` key into a functional modifier layer. It moves Copy/Paste and navigation to the top row, eliminating the need to reach for `Ctrl`, `Alt`, or `Shift` at the bottom of the keyboard.
+### An AutoHotkey script that turns your `Tab` key into a functional modifier layer
+
+It moves Copy/Paste and navigation to the top row, eliminating the need to reach for `Ctrl`, `Alt`, or `Shift` at the bottom of the keyboard.
+
+## This project is no longer developed
+
+This is an early prototype, and no further improvements will be made here. Development continues in **[TTBuddyAI](https://github.com/alexanderM23/TTBuddyAI)**: a ready Windows installer, a portable `.exe`, and scripts for AutoHotkey v1.1 and v2.0.
+
+The script here stays as it is. It is written for AutoHotkey v1.1.
+
+TTBuddyAI is not an exact copy: it has no File Explorer keys (`Tab` + `X`, `B`, `A`, `F`), and there `Tab` + `S` / `D` send `Shift` + `Enter` (plain `Enter` is on `Tab` + `G` / `H`).
+
+---
 
 ## 👀 A concept picture (not part of the script)
 
 <p align="center"><img src="docs/tab-lock.gif" alt="Concept animation: a Tab key held down, the top row turns into Copy, Paste, Cut, Select All" width="720"></p>
 
-<p align="center"><sub>A concept animation. It is not a recording of the script.</sub></p>
+<p align="center"><em>A concept animation. It is not a recording of the script.</em></p>
 
 The script itself is simple: you hold `Tab` with your own finger and tap a top-row key. `Tab` + `1` is Copy. You don't need a clamp, extra buttons or any hardware, just the `.ahk` file.
 
@@ -63,8 +75,8 @@ Active when focus is on Windows Explorer or file lists.
 
 ## 🛠 Installation & Usage
 
-1. Install [AutoHotkey](https://www.autohotkey.com/) (Check code for v1.1 or v2.0 compatibility).
-2. Download `TanTadiTaz_v2.ahk` from this repository.
+1. Install [AutoHotkey](https://www.autohotkey.com/) **v1.1**.
+2. Download `Autohotkey-Tan-Tadi-Taz-TaLa-Script.ahk` from this repository.
 3. Double-click the script to run.
 
 ### System Controls
@@ -83,7 +95,7 @@ Just being honest about the friction points:
 3.  **IDE Conflict:** Can conflict with code editors that use `Tab` heavily for autocomplete (IntelliSense). I recommend adding `IfWinNotActive` exceptions for your specific IDE.
 
 ## License
-MIT. Feel free to fork and adapt to your workflow.
+Released under the [MIT License](LICENSE). Feel free to fork and adapt to your workflow.
 
 ---
-*Created by Aleksandrs M. Orrin. Code is ugly, but it works.*
+*Created by Alex Orren. Code is ugly, but it works.*
